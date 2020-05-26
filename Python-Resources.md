@@ -1,3 +1,7 @@
+# Realpython Github Intro
+
+https://realpython.com/python-git-github-intro
+
 # Choosing an Open source licence
 
 https://choosealicense.com/
@@ -5,10 +9,6 @@ https://choosealicense.com/
 # Creating a README for Github Projects
 
 https://dbader.org/blog/write-a-great-readme-for-your-github-project
-
-# Realpython Github Intro
-
-https://realpython.com/python-git-github-intro
 
 # RealPython .gitignore file samples
 
