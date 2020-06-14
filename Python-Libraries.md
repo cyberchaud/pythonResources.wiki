@@ -14,8 +14,14 @@ Creates CLI tables to display data
 
 https://pypi.org/project/tabulate/
 
-#pimentjo
+#pimento
 
 Simple CLI menu module
 
 https://github.com/toejough/pimento
+
+#ASCIImatics
+
+Full text UIs for python
+
+https://pypi.org/project/asciimatics/
