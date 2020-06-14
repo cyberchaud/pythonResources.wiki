@@ -25,3 +25,9 @@ https://github.com/toejough/pimento
 Full text UIs for python
 
 https://pypi.org/project/asciimatics/
+
+# pyperclip 
+
+Clipboard copy and paste library for Python
+
+https://pypi.org/project/pyperclip/
